@@ -1,4 +1,6 @@
 # Conshell
+
+IMPORTANT: this is an abandoned project
 An advanced console application.  
 there are settings that can be changed and the settings that can be changed are:  
 openonboot: open a path saved by the next setting,  
